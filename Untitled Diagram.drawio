@@ -1,0 +1,215 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="Page-1" id="rvDgCYMORpaWAIdBLVVT">
+    <mxGraphModel dx="2160" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="simple">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;TERRAFORM AZURE RESOURCE GROUP DEPLOYMENT WORKFLOW&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="300" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--46" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--16" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.computer;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="210" width="320" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--17" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.544;entryY=0.006;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--18" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;align=center;" value="RG.TF" vertex="1">
+          <mxGeometry height="130" width="130" x="60" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="CODE" vertex="1">
+          <mxGeometry height="90" width="180" x="160" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=light-dark(#5c2350, #a0bcd2);" value="TERMINAL" vertex="1">
+          <mxGeometry height="50" width="180" x="160" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="VS CODE&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="55" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--24" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--25">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="TERRAFORM AZURE PROVIDER" vertex="1">
+          <mxGeometry height="70" width="162.5" x="440" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--33" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;pre style=&quot;box-sizing: inherit; margin: 0px; padding: 1em; -webkit-font-smoothing: auto; font-family: Inconsolata, Hack, &amp;quot;SF Mono&amp;quot;, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Source Code Pro&amp;quot;, &amp;quot;Ubuntu Mono&amp;quot;, monospace; background-color: rgb(247, 248, 250); color: rgb(85, 85, 85); font-size: 16px; overflow: auto; overflow-wrap: normal; text-align: start;&quot;&gt;&lt;code class=&quot;language-hcl&quot; style=&quot;box-sizing: inherit; -webkit-font-smoothing: auto; font-family: Inconsolata, Hack, &amp;quot;SF Mono&amp;quot;, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Source Code Pro&amp;quot;, &amp;quot;Ubuntu Mono&amp;quot;, monospace; background-color: rgb(255, 255, 255); border-radius: 0.5em; color: rgb(82, 87, 97); font-size: 12px; padding: 0px;&quot;&gt;terraform {&lt;br&gt;  required_providers {&lt;br&gt;    azurerm = {&lt;br&gt;      source  = &quot;hashicorp/azurerm&quot;&lt;br&gt;      version = &quot;4.67.0&quot;&lt;br&gt;    }&lt;br&gt;  }&lt;br&gt;}&lt;br&gt;&lt;br&gt;provider &quot;azurerm&quot; {&lt;br&gt;  features{}&lt;br&gt;}&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="270" width="290" x="350" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--66" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--27" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="THERE ARE TWO BLOCKS ONE IS TERRAFORM BLOCK AND ANOTHER ONE IS PROVIDER BLOCK" vertex="1">
+          <mxGeometry height="150" width="260" x="391.25" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--28" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.538;entryY=-0.013;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--35" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Run Terraform commands in terminal" vertex="1">
+          <mxGeometry height="60" width="120" x="115" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--37" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Type command Terraform --help" vertex="1">
+          <mxGeometry height="60" width="120" x="115" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--53" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--110" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="1050" />
+              <mxPoint x="40" y="810" />
+              <mxPoint x="-130" y="810" />
+              <mxPoint x="-130" y="1240" />
+            </Array>
+            <mxPoint x="-130" y="1230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Terraform Init" vertex="1">
+          <mxGeometry height="60" width="120" x="115" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&amp;nbsp;searches for &lt;code data-start=&quot;89&quot; data-end=&quot;94&quot;&gt;.tf&lt;/code&gt; files in the folder and looks for the provider block inside them." vertex="1">
+          <mxGeometry height="60" width="120" x="-200" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#b1ddf0;strokeColor=#10739e;" value="After searching, it downloads the providers from the registry and stores them in the &lt;code data-start=&quot;119&quot; data-end=&quot;131&quot;&gt;.terraform&lt;/code&gt; folder on the local machine.”" vertex="1">
+          <mxGeometry height="110" width="160" x="-210" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" value="it locks the version by creating a &lt;code data-start=&quot;73&quot; data-end=&quot;80&quot;&gt;.lock&lt;/code&gt; file" vertex="1">
+          <mxGeometry height="70" width="150" x="-200" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="if we have changed the version we need to updagre the init command..terraform init --upgrade" vertex="1">
+          <mxGeometry height="90" width="150" x="-200" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--55" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Terraform fmt" vertex="1">
+          <mxGeometry height="40" width="125" x="117.5" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="FORMATS THE CODE" vertex="1">
+          <mxGeometry height="40" width="125" x="315" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--52" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--49" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.587;entryY=-0.017;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;shape=wire;dashed=1;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--57" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--56">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1255" />
+              <mxPoint x="260" y="1290" />
+              <mxPoint x="378" y="1290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--104" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--102">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Terraform validate" vertex="1">
+          <mxGeometry height="40" width="125" x="117.5" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="Check Syntax errror" vertex="1">
+          <mxGeometry height="40" width="125" x="315" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--71" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--70">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--75" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="TERRAFORM PLAN" vertex="1">
+          <mxGeometry height="40" width="125" x="120" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--74" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--84" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--77">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="TERRAFORM APPLY" vertex="1">
+          <mxGeometry height="40" width="125" x="120" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--64" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" value="Next, define the Azure resource block" vertex="1">
+          <mxGeometry height="150" width="260" x="740" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--65" parent="1" style="text;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" value="resource &quot;azurerm_resource_group&quot; &quot;example&quot; {&#xa;  name     = &quot;example&quot;&#xa;  location = &quot;West Europe&quot;&#xa;}" vertex="1">
+          <mxGeometry height="80" width="290" x="740" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--67" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.453;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="P-kh6hiRjFFoq8jXy-Q--65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Terraform plan shows the execution plan and previews infrastructure changes before applying them" vertex="1">
+          <mxGeometry height="100" width="170" x="335" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="Terraform apply executes the planned changes and deploys infrastructure." vertex="1">
+          <mxGeometry height="100" width="170" x="335" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--88" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--77" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="terraform apply -auto-approve" vertex="1">
+          <mxGeometry height="40" width="125" x="120" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--81" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="CODE" vertex="1">
+          <mxGeometry height="40" width="125" x="-125" y="1745" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--82" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value=".TFSTATE" vertex="1">
+          <mxGeometry height="40" width="125" x="55" y="1740" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="AZURE PORTAL" vertex="1">
+          <mxGeometry height="40" width="125" x="225" y="1740" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--86" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.6;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--81">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--87" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.309;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--96" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="EQUIBILIRRIUM STATE/ ZERO DRIFT STATE" vertex="1">
+          <mxGeometry height="80" width="520" x="-160" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--100" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="====" vertex="1">
+          <mxGeometry height="25" width="60" y="1745" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--101" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="====" vertex="1">
+          <mxGeometry height="30" width="60" x="170" y="1745" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--105" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="AZ LOGIN" vertex="1">
+          <mxGeometry height="40" width="125" x="120" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--106" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--82" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;flowAnimation=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="1910" />
+            </Array>
+            <mxPoint x="200" y="1770" as="sourcePoint" />
+            <mxPoint x="-70" y="1790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-kh6hiRjFFoq8jXy-Q--108" edge="1" parent="1" source="P-kh6hiRjFFoq8jXy-Q--83" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="P-kh6hiRjFFoq8jXy-Q--96" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="1860" />
+            </Array>
+            <mxPoint x="288" y="1820" as="sourcePoint" />
+            <mxPoint x="510" y="1930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
